@@ -1,13 +1,12 @@
 {
-  "title": "Care țări UE oferă cele mai bune perspective de angajare?",
-  "subtitle": "Creșterea viitoare a ocupării forței de muncă în aceste țări în perioada 2022-2035 este estimată la 5,6%.",
+  "title": "Ce proporție dintre tinerii europeni sunt absolvenți?",
+  "subtitle": "În 2025, 44,8% dintre persoanele cu vârsta cuprinsă între 25 și 34 de ani din UE-27 absolviseră studii superioare. Obiectivul UE pentru învățământul terțiar este de 45% până în 2030.",
   "textNoteDescription": "Nota",
-  "textNote": "sdchdc",
+  "textNote": "Învățământ terțiar, adică educația oferită de universități și alte instituții de învățământ superior.",
   "textSourceDescription": "Sursă",
-  "textSource": "sdcshdc",
+  "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Accesați datele",
-  "extraInfo_DE": "Germania accelerează lansarea energiei regenerabile, țintește 80% energie curată până în 2030",
-  "extraInfo_FR": "Parlamentul francez aprobă un proiect de lege major de reformă a imigrației pe fondul protestelor la nivel național",
-  "legend1": "Nu există date disponibile",
+  "legend1": "Nu sunt disponibile date",
+  "customUnitLabel": "de 25-34 de ani cu studii superioare",
   "tooltipExtraInfoLabel": "Click aici"
 }
