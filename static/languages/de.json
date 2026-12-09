@@ -1,13 +1,12 @@
 {
-  "title": "Welche EU-Länder bieten die besten Beschäftigungsaussichten?",
-  "subtitle": "Das künftige Beschäftigungswachstum in diesen Ländern im Zeitraum 2022–2035 wird auf 5,6 % geschätzt.",
+  "title": "Welcher Anteil der jungen Europäer hat einen Hochschulabschluss?",
+  "subtitle": "Im Jahr 2025 hatten 44,8 % der 25- bis 34-Jährigen in der EU-27 einen Hochschulabschluss. Das EU-Ziel für die Hochschulbildung liegt bei 45 % bis 2030.",
   "textNoteDescription": "Notiz",
-  "textNote": "sdchdc",
+  "textNote": "Tertiärbildung, d.h. die von Universitäten und anderen Hochschulen angebotene Bildung.",
   "textSourceDescription": "Quelle",
-  "textSource": "Abonnieren",
-  "linkDataAccessDescription": "Zugriff auf die Daten",
-  "extraInfo_DE": "Deutschland beschleunigt Ausbau erneuerbarer Energien und strebt bis 2030 80 % sauberen Stromanteil an",
-  "extraInfo_FR": "Französisches Parlament verabschiedet inmitten landesweiter Proteste ein umfassendes Gesetz zur Einwanderungsreform",
+  "textSource": "Eurostat (2026)",
+  "linkDataAccessDescription": "Greifen Sie auf die Daten zu.",
   "legend1": "Keine Daten verfügbar",
+  "customUnitLabel": "von Personen im Alter von 25 bis 34 Jahren mit Hochschulabschluss",
   "tooltipExtraInfoLabel": "klicken Sie hier"
 }
