@@ -1,13 +1,12 @@
 {
-  "title": "Které země EU nabízejí nejlepší vyhlídky na zaměstnání?",
-  "subtitle": "Budoucí růst zaměstnanosti v těchto zemích v letech 2022-2035 se odhaduje na 5,6 %.",
+  "title": "Jaký podíl mladých Evropanů jsou absolventi?",
+  "subtitle": "V roce 2025 mělo v EU-27 44,8 % osob ve věku 25–34 let dokončené vysokoškolské vzdělání. Cílem EU v oblasti terciárního vzdělání je do roku 2030 dosáhnout 45 %.",
   "textNoteDescription": "Poznámka",
-  "textNote": "sdchdc",
+  "textNote": "Terciární vzdělávání, tj. vzdělávání poskytované univerzitami a jinými institucemi vyššího vzdělávání.",
   "textSourceDescription": "Zdroj",
-  "textSource": "sdcshdc",
+  "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Přístup k datům",
-  "extraInfo_DE": "Německo urychluje zavádění obnovitelné energie a do roku 2030 si klade za cíl 80 % čisté energie",
-  "extraInfo_FR": "Francouzský parlament schválil návrh zákona o velké imigrační reformě uprostřed celonárodních protestů",
-  "legend1": "Nejsou k dispozici žádné údaje",
+  "legend1": "Nejsou k dispozici žádná data",
+  "customUnitLabel": "ve věku 25–34 let s dosaženým terciárním vzděláním",
   "tooltipExtraInfoLabel": "Klikněte zde"
 }
