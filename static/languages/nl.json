@@ -1,13 +1,12 @@
 {
-  "title": "Welke EU-landen bieden de beste werkgelegenheidsvooruitzichten?",
-  "subtitle": "De toekomstige werkgelegenheidsgroei in deze landen in de periode 2022-2035 wordt geschat op 5,6%.",
+  "title": "Welk percentage van de jonge Europeanen heeft een universitaire opleiding afgerond?",
+  "subtitle": "In 2025 had 44,8% van de 25- tot 34-jarigen in de EU27 een hogere opleiding afgerond. De EU-doelstelling voor hoger onderwijs is 45% in 2030.",
   "textNoteDescription": "Opmerking",
-  "textNote": "sdchdc",
+  "textNote": "Tertiair onderwijs, oftewel onderwijs dat wordt aangeboden door universiteiten en andere instellingen voor hoger onderwijs.",
   "textSourceDescription": "Bron",
-  "textSource": "sdcshdc",
+  "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Toegang tot de gegevens",
-  "extraInfo_DE": "Duitsland versnelt uitrol van hernieuwbare energie, streeft naar 80% schone energie in 2030",
-  "extraInfo_FR": "Frans parlement keurt groot wetsvoorstel immigratiehervorming goed te midden van landelijke protesten",
   "legend1": "Geen gegevens beschikbaar",
+  "customUnitLabel": "van 25-34 jaar met een tertiaire opleiding",
   "tooltipExtraInfoLabel": "Klik hier"
 }
