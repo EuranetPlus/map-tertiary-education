@@ -1,13 +1,12 @@
 {
-  "title": "Kurios ES šalys siūlo geriausias įsidarbinimo perspektyvas?",
-  "subtitle": "Skaičiuojama, kad būsimas užimtumo augimas šiose šalyse 2022–2035 m. sieks 5,6 proc.",
+  "title": "Kokia jaunų europiečių dalis yra absolventai?",
+  "subtitle": "2025 m. 44,8 % 25–34 metų amžiaus žmonių ES 27 valstybėse narėse turėjo aukštąjį išsilavinimą. ES tikslas, kad iki 2030 m. aukštojo mokslo lygis pasiektų 45 %.",
   "textNoteDescription": "Pastaba",
-  "textNote": "sdchdc",
+  "textNote": "Aukštasis išsilavinimas, t. y. universitetų ir kitų aukštojo mokslo įstaigų teikiamas išsilavinimas.",
   "textSourceDescription": "Šaltinis",
-  "textSource": "sdcshdc",
-  "linkDataAccessDescription": "Pasiekite duomenis",
-  "extraInfo_DE": "Vokietija paspartina atsinaujinančios energijos diegimą ir siekia 80 % švarios energijos iki 2030 m.",
-  "extraInfo_FR": "Prancūzijos parlamentas, kilus protestams visoje šalyje, patvirtino pagrindinį imigracijos reformos įstatymo projektą",
+  "textSource": "Eurostatas (2026 m.)",
+  "linkDataAccessDescription": "Prieiga prie duomenų",
   "legend1": "Nėra duomenų",
-  "tooltipExtraInfoLabel": "Spauskite čia"
+  "customUnitLabel": "25–34 metų amžiaus asmenys, įgiję aukštąjį išsilavinimą",
+  "tooltipExtraInfoLabel": "Spustelėkite čia"
 }
