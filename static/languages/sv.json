@@ -1,13 +1,12 @@
 {
-  "title": "Vilka EU-länder erbjuder de bästa sysselsättningsmöjligheterna?",
-  "subtitle": "Framtida sysselsättningstillväxt i dessa länder 2022-2035 beräknas till 5,6 %.",
+  "title": "Hur stor andel av unga européer är utexaminerade?",
+  "subtitle": "År 2025 hade 44,8 % av personerna i åldern 25–34 år i EU27 avslutat högre utbildning. EU:s mål för högre utbildning är 45 % år 2030.",
   "textNoteDescription": "Notera",
-  "textNote": "sdchdc",
+  "textNote": "Högre utbildning, dvs. utbildning som tillhandahålls av universitet och andra högre utbildningsinstitutioner.",
   "textSourceDescription": "Källa",
-  "textSource": "sdcshdc",
-  "linkDataAccessDescription": "Få åtkomst till data",
-  "extraInfo_DE": "Tyskland accelererar utbyggnaden av förnybar energi, siktar på 80 % ren kraft till 2030",
-  "extraInfo_FR": "Det franska parlamentet godkänner lagförslaget om stora invandringsreformer under rikstäckande protester",
+  "textSource": "Eurostat (2026)",
+  "linkDataAccessDescription": "Åtkomst till data",
   "legend1": "Inga data tillgängliga",
+  "customUnitLabel": "av 25–34 år med högskoleutbildning",
   "tooltipExtraInfoLabel": "Klicka här"
 }
