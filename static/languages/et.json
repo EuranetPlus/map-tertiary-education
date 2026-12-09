@@ -1,13 +1,12 @@
 {
-  "title": "Millised ELi riigid pakuvad parimaid töövõimalusi?",
-  "subtitle": "Nendes riikides on edaspidine tööhõive kasv aastatel 2022–2035 hinnanguliselt 5,6%.",
+  "title": "Kui suur osa noortest eurooplastest on lõpetanud ülikooli?",
+  "subtitle": "2025. aastal oli EL 27-s 44,8%-l 25–34-aastastest inimestest kõrgharidus. ELi eesmärk kolmanda taseme hariduse osas on 2030. aastaks 45%.",
   "textNoteDescription": "Märkus",
-  "textNote": "sdchdc",
+  "textNote": "Kolmanda taseme haridus st ülikoolide ja teiste kõrgharidusasutuste pakutav haridus.",
   "textSourceDescription": "Allikas",
-  "textSource": "sdcshdc",
+  "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Juurdepääs andmetele",
-  "extraInfo_DE": "Saksamaa kiirendab taastuvenergia kasutuselevõttu, seab eesmärgiks 80% puhta energia kasutamise aastaks 2030",
-  "extraInfo_FR": "Prantsusmaa parlament kiitis üleriigiliste protestide taustal heaks immigratsioonireformi seaduse eelnõu",
-  "legend1": "Andmed puuduvad",
-  "tooltipExtraInfoLabel": "Klõpsake siin"
+  "legend1": "Andmed pole saadaval",
+  "customUnitLabel": "25–34-aastastest, kellel on kõrgharidus",
+  "tooltipExtraInfoLabel": "Kliki siia"
 }
