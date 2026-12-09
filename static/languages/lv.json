@@ -1,13 +1,12 @@
 {
-  "title": "Kuras ES valstis piedāvā vislabākās nodarbinātības izredzes?",
-  "subtitle": "Nākotnes nodarbinātības pieaugums šajās valstīs 2022.-2035.gadā tiek lēsts 5,6% apmērā.",
+  "title": "Cik liela daļa jauno eiropiešu ir absolventi?",
+  "subtitle": "2025. gadā 44,8 % iedzīvotāju vecumā no 25 līdz 34 gadiem ES 27 bija ieguvuši augstāko izglītību. ES mērķis attiecībā uz augstāko izglītību ir 45 % līdz 2030. gadam.",
   "textNoteDescription": "Piezīme",
-  "textNote": "sdchdc",
+  "textNote": "Augstākā izglītība, t. i., izglītība, ko sniedz universitātes un citas augstākās izglītības iestādes.",
   "textSourceDescription": "Avots",
-  "textSource": "sdcshdc",
+  "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Piekļūstiet datiem",
-  "extraInfo_DE": "Vācija paātrina atjaunojamās enerģijas ieviešanu, paredz 80% tīras enerģijas līdz 2030. gadam",
-  "extraInfo_FR": "Francijas parlaments valsts mēroga protestu laikā apstiprina nozīmīgo imigrācijas reformas likumprojektu",
-  "legend1": "Nav pieejami dati",
+  "legend1": "Dati nav pieejami",
+  "customUnitLabel": "25–34 gadu vecumā ar augstāko izglītību",
   "tooltipExtraInfoLabel": "Noklikšķiniet šeit"
 }
